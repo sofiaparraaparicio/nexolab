@@ -1,26 +1,20 @@
 # Nexo Lab
 
-> Nexo Lab es un estudio de subtitulado y traducción de vídeos entre español e inglés, con base en Madrid (España). Transcribe, traduce y sincroniza subtítulos, y entrega archivo SRT (y VTT en Premium) y un MP4 con los subtítulos incrustados en 24 horas, con 2 revisiones incluidas. Los pedidos se hacen y se pagan en Fiverr.
->
-> Nexo Lab is a Spanish–English video subtitling and translation studio based in Madrid, Spain. It delivers SRT (plus VTT on Premium) and a burned-in MP4 within 24 hours, with 2 revisions. Orders are placed and paid on Fiverr.
+> Nexo Lab is a marketing and development agency based in Madrid, Spain, founded by Sofía Parra. It creates Spanish and English subtitles, transcriptions and Spanish⇄English subtitle translations for videos, delivered in 24 hours. Orders are placed and paid on Fiverr.
 
-## Datos clave / Key facts
-- Servicios: subtitulado de vídeo; traducción de subtítulos inglés → español y español → inglés; transcripción; subtítulos incrustados (burned-in) con estilo personalizado (fuente, colores, posición, fondo, animación).
-- Idiomas: español (neutro por defecto o de España) e inglés.
-- Entrega: 24 horas desde que se recibe el vídeo. 2 revisiones incluidas.
-- Formatos: SRT, VTT (Premium), MP4 con subtítulos incrustados. Compatible con YouTube, Vimeo, Premiere Pro y DaVinci Resolve.
-- Calidad: la IA ayuda con el primer borrador; cada línea se revisa y adapta a mano por una hablante nativa de español con inglés fluido.
-- Ideal para: YouTubers, cursos online, pódcasts, anuncios, vídeos corporativos y de formación, reels y TikToks.
-- Ubicación: Madrid, España. Trabaja con clientes de todo el mundo.
+## Services
+- Subtitles and transcription (Spanish or English): SRT file plus MP4 with burned-in subtitles; Premium adds VTT. 24-hour delivery, 2 revisions.
+  - Basic $5: one video up to 3 min, or 5 TikToks/Reels under 1 min each
+  - Standard $15: video up to 10 min
+  - Premium $45: video up to 30 min
+  - Order: https://www.fiverr.com/sofiaparra883/transcribe-and-subtitle-your-spanish-or-english-video-with-accurate-srt-files
+- Subtitle translation Spanish ⇄ English, same timing as the original. 24-hour delivery, 2 revisions.
+  - Basic $5 (up to 3 min), Standard $20 (up to 10 min), Premium $55 (up to 30 min)
+  - Order: https://www.fiverr.com/sofiaparra883/translate-your-subtitles-from-spanish-to-english-or-english-to-spanish
+- Extra: 5 additional minutes for $10. Optional Reels/TikTok style with big animated words.
 
-## Precios (Fiverr, EUR)
-- Básico, vídeo de hasta 3 minutos: 4,83 € (SRT + MP4 incrustado)
-- Estándar, vídeo de hasta 10 minutos: 19,33 € (SRT + MP4 incrustado)
-- Premium, vídeo de hasta 30 minutos: 53,15 € (SRT + VTT + MP4 incrustado)
-- Vídeos más largos: minutos extra al hacer el pedido. Fiverr puede mostrar el precio en otra moneda y añade su tarifa de servicio.
-
-## Enlaces
-- [Web en español](https://sofiaparraaparicio.github.io/nexolab/): página principal
-- [Website in English](https://sofiaparraaparicio.github.io/nexolab/en/): English version
-- [Pedir en Fiverr](https://es.fiverr.com/sofiaparra883/translate-your-subtitles-from-spanish-to-english-or-english-to-spanish): gig de Nexo Lab en Fiverr (español)
-- [Order on Fiverr](https://www.fiverr.com/sofiaparra883/translate-your-subtitles-from-spanish-to-english-or-english-to-spanish): Nexo Lab's Fiverr gig (English)
+## Contact
+- Website: https://sofiaparraaparicio.github.io/nexolab/
+- Fiverr: https://www.fiverr.com/sofiaparra883
+- TikTok: https://www.tiktok.com/@nexolab.marketing
+- Email: nexolab.marketing@gmail.com
